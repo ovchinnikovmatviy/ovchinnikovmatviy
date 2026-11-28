@@ -8,15 +8,18 @@ First-year Computer Science student at PJATK in Warsaw, looking for a first juni
 
 ### Technical skills
 
-- **Frontend:** React, JavaScript, HTML, CSS, React Router, Redux Toolkit, TanStack Query.
-- **Backend:** C#, ASP.NET Core MVC, Entity Framework Core, SQL Server.
-- **Tools and other:** Git, GitHub, REST APIs, Axios, Vite, npm, Visual Studio; Python basics.
+- **Frontend:** React, JavaScript, HTML, CSS, React Router, Redux Toolkit, TanStack Query, Axios.
+- **Backend:** C#, ASP.NET Core MVC, Entity Framework Core, SQL Server, Python (basic), Django.
+- **Cloud:** Cloudflare Workers, Pages and D1 (project deployment).
+- **Tools and APIs:** Git, GitHub, REST APIs, Vite, npm, Visual Studio.
 
 ### Selected projects
 
 | Project | Description |
 | --- | --- |
+| [Boża Łaska](https://github.com/ovchinnikovmatviy/bozalaska-website-showcase) · [Live site](https://bozalaska.eu/) | Four-language church website in Warsaw with a live schedule and service recordings. The invitation-only editor supports drafts, publishing, rollback and an audit log. JavaScript, Cloudflare Pages, Workers, D1 and Clerk. |
 | [MyStat](https://github.com/ovchinnikovmatviy/ovchinnikovmatviy/tree/main/projects/mystat) · [Demo](https://mystat-concept.pages.dev/) | Co-created an IT STEP student portal redesign concept with Nikita Popruga. Responsive UI, three languages, light/dark themes and a customizable dashboard. IT STEP positively received the concept and stated plans to implement it. Demo data; no live backend. |
+| [The Mentalist - CBI Archive](https://github.com/ovchinnikovmatviy/mentalist-cbi-archive-showcase) · [Live demo](https://mentalist-cbi-archive.pages.dev/) | Bilingual IT STEP coursework project with 151 episodes across seven seasons. Viewing progress unlocks episode details and character dossiers without spoilers. Python, Django, JavaScript and Cloudflare Workers with D1. |
 | [ServiceDesk](https://github.com/ovchinnikovmatviy/service-desk-react) | React service-request app with customer/operator roles, protected routes, validated forms, status updates and a mock REST API. TanStack Query, Axios and Zod. |
 | [Sports Gym CMS](https://github.com/ovchinnikovmatviy/sports-gym-cms) | C#/ASP.NET Core MVC website and admin CMS with EF Core and SQL Server: blog, category search, moderated comments and content publishing. |
 | [Quiet Loop](https://github.com/ovchinnikovmatviy/quiet-loop-warsaw-showcase) | Personal iOS cycling app for Warsaw, built with React Native, Expo and TypeScript: route planning, GPS ride recording and local ride history. |
@@ -49,15 +52,18 @@ Polish B2 · English A2 · Ukrainian native · Russian C2. Based in Warsaw, open
 
 ### Технические навыки
 
-- **Frontend:** React, JavaScript, HTML, CSS, React Router, Redux Toolkit, TanStack Query.
-- **Backend:** C#, ASP.NET Core MVC, Entity Framework Core, SQL Server.
-- **Инструменты и другое:** Git, GitHub, REST API, Axios, Vite, npm, Visual Studio; основы Python.
+- **Frontend:** React, JavaScript, HTML, CSS, React Router, Redux Toolkit, TanStack Query, Axios.
+- **Backend:** C#, ASP.NET Core MVC, Entity Framework Core, SQL Server, Python (базовый уровень), Django.
+- **Развёртывание проектов:** Cloudflare Workers, Pages и D1.
+- **Инструменты и API:** Git, GitHub, REST API, Vite, npm, Visual Studio.
 
 ### Избранные проекты
 
 | Проект | Описание |
 | --- | --- |
+| [Boża Łaska](https://github.com/ovchinnikovmatviy/bozalaska-website-showcase) · [Сайт](https://bozalaska.eu/) | Сайт церкви в Варшаве на четырёх языках с актуальным расписанием и записями богослужений. Закрытый редактор поддерживает черновики, публикацию, откат и журнал действий. JavaScript, Cloudflare Pages, Workers, D1 и Clerk. |
 | [MyStat](https://github.com/ovchinnikovmatviy/ovchinnikovmatviy/tree/main/projects/mystat) · [Демо](https://mystat-concept.pages.dev/) | Совместный с Никитой Попругой концепт обновления студенческого портала IT STEP. Адаптивный интерфейс, три языка, светлая/тёмная темы и настраиваемая панель. IT STEP положительно оценили концепт и сообщили о планах его внедрения. Данные демонстрационные, рабочего backend нет. |
+| [Менталист - Архив КБР](https://github.com/ovchinnikovmatviy/mentalist-cbi-archive-showcase) · [Демо](https://mentalist-cbi-archive.pages.dev/) | Двуязычный учебный проект IT STEP с каталогом из 151 серии за семь сезонов. Прогресс зрителя определяет, какие описания и досье доступны без спойлеров. Python, Django, JavaScript и Cloudflare Workers с D1. |
 | [ServiceDesk](https://github.com/ovchinnikovmatviy/service-desk-react) | React-приложение для заявок с ролями клиента и оператора, защищёнными маршрутами, валидацией форм, изменением статусов и mock REST API. TanStack Query, Axios и Zod. |
 | [Sports Gym CMS](https://github.com/ovchinnikovmatviy/sports-gym-cms) | Сайт и административная CMS фитнес-клуба на C#/ASP.NET Core MVC, EF Core и SQL Server: блог, поиск по категориям, модерация комментариев и публикация контента. |
 | [Quiet Loop](https://github.com/ovchinnikovmatviy/quiet-loop-warsaw-showcase) | Личное приложение для велопоездок по Варшаве на iOS, созданное с React Native, Expo и TypeScript: планирование маршрутов, запись GPS-поездок и локальная история. |
